@@ -17,15 +17,14 @@
 
 PRAGMA foreign_keys = ON;
 
-DROP VIEW IF EXISTS v_grades;
-DROP VIEW IF EXISTS v_grades;
+DROP VIEW IF EXISTS v_grades; 
 DROP TABLE IF EXISTS tasks;
 DROP TABLE IF EXISTS exams;
 DROP TABLE IF EXISTS enrollments;
 DROP TABLE IF EXISTS courses;
 DROP TABLE IF EXISTS students;
 DROP TABLE IF EXISTS departments;
-
+ 
 CREATE TABLE departments (
     department_id INTEGER PRIMARY KEY AUTOINCREMENT,
     name          TEXT NOT NULL UNIQUE
