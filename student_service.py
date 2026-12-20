@@ -1,6 +1,6 @@
-from backend import db
-from backend.calculations import grade_for, calc_gpa, standing, days_left
-from backend.validators import validate_student_code, ValidationError
+from db import db
+from calculations import grade_for, calc_gpa, standing, days_left
+from validators import validate_student_code, ValidationError
 
 
 def authenticate(code):

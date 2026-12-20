@@ -1,8 +1,8 @@
 """backend1: INSERT / UPDATE / DELETE"""  # noqa: N999
 
 
-from backend import db
-from backend.validators import ValidationError, validate_exam, validate_task
+import db
+from validators import ValidationError, validate_exam, validate_task
 
 _CURRENT = ("(SELECT course_id FROM enrollments "
             "WHERE student_id = ? AND status = 'in_progress')")

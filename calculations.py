@@ -67,3 +67,12 @@ def days_left_text(value, today=None):
     if n == 1:
         return "Tomorrow"
     return f"{n} days"
+
+if __name__ == "__main__":
+    rows = [
+        {"score": 95, "credits": 3},
+        {"score": 85, "credits": 4},
+        {"score": 75, "credits": 3}
+    ]
+    gpa = calc_gpa(rows)
+    print(f"GPA: {gpa}")
